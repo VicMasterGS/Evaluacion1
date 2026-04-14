@@ -1,0 +1,39 @@
+body{
+    background-color: white;
+}
+header{
+    background-color: lightgray;
+    padding:15px;
+    text-align: center;
+}
+h1{
+    color:darkslategray
+}
+h2{
+    color:darkslategray;
+}
+main{
+    background-color: white;
+    padding:30px;
+    text-align: center;
+}
+sep1{
+    background-color: lightgray;
+    padding: 10px;
+}
+sep2{
+    background-color: rgb(81, 149, 250);
+    color:white;
+    padding: 15px;
+    text-align: center;
+}
+footer{
+    background-color: rgb(47, 25, 90);
+    color: white;
+    text-align: center;
+}
+sep4{
+    background-color: rgb(79, 89, 116);
+    color: white;
+    text-align: center;
+}
