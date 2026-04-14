@@ -20,20 +20,35 @@ main{
 sep1{
     background-color: lightgray;
     padding: 10px;
+    text-align: left;
 }
 sep2{
     background-color: rgb(81, 149, 250);
     color:white;
-    padding: 15px;
+    padding: 20px;
     text-align: center;
 }
-footer{
-    background-color: rgb(47, 25, 90);
+
+sep3{
+    background-color: lightgray;
+    text-align: center;
+
+}
+
+sep4{
+    background-color: lightgray;
+    text-align: center;
+
+}
+
+sep5{
+    background-color: rgb(79, 89, 116);
     color: white;
     text-align: center;
 }
-sep4{
-    background-color: rgb(79, 89, 116);
+
+footer{
+    background-color: rgb(47, 25, 90);
     color: white;
     text-align: center;
 }
